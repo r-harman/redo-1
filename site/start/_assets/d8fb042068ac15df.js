@@ -1,0 +1,10 @@
+(globalThis["webpackChunk_canva_web"] = globalThis["webpackChunk_canva_web"] || []).push([[57135],{
+
+/***/ 715834:
+function(_,__,__webpack_require__){__webpack_require__.n_x=__webpack_require__.n;const __web_req__=__webpack_require__;__web_req__(765703);__web_req__(743167);globalThis._5f74ec40302898c5a55451c9fbd04240=globalThis._5f74ec40302898c5a55451c9fbd04240||{};(function(__c){var J=__c.J;var P6d=__webpack_require__(296713),h4=P6d.jsx,Q6d=P6d.jsxs;var R6d=__webpack_require__(119368).PA;__webpack_require__(978109);var S6d=class{fill(a,b){b=b.Wh(b.C.fill);if(a=this.Qu.Boa?.(a,b))return{...a,Do:J("n70Rlw")}}constructor(a){this.Qu=a;this.createNode=(b,c)=>({...b,type:14,fill:this.fill(b,c),description:void 0,Do:J("n70Rlw")})}};var U6d=R6d(function({element:a,Qj:b,s_:c,fs:d}){var e=b.id,f=b.role,g=b.Do,h=b.state,k=b.description,l=b.name;b=b.hidden;c=Array.from(c.entries());h=__c.sy(__c.ty(Object.values({...h,...k}).filter(m=>!!m)));a=a.C.link;return Q6d("div",{id:e,role:f,...__c.Av(),"aria-roledescription":g,"aria-label":l,"aria-hidden":b||void 0,...h,children:[!!a?.length&&h4(__c.uy,{href:a,R7:e,nv:d}),c.map(([m,n])=>h4(T6d,{Hna:n},m))]})}),T6d=R6d(function({Hna:a}){var b=a.id,c=a.role,d=a.Do,e=a.name;return(a=a.fill)?
+h4(__c.RHd,{E1a:{...a,id:b}}):h4("div",{id:b,role:c,...__c.Av(),"aria-roledescription":d,"aria-label":e})});var V6d=class{name(a){var b=this.Vva(a);return b?b:__c.ty([J("Ev02og"),...Object.values(this.Uva(a))])}Vva(a){if(a=a.cb)return a.text}Uva(a){return{cells:__c.mc("o+uW+w",[a.cells.size]),spacing:this.spacing(a)}}description(a,b){b=this.Vva(b)?this.Uva(b):{cells:void 0,spacing:void 0};return{...a.description,...b}}spacing(a){var b=a.layout.EH;a=a.layout.vJ;return b>12||a>12?J("A6f9oQ"):b>0||a>0?J("exwHVg"):J("Sc4vUA")}constructor(){this.createNode=(a,b)=>{b=b.C;return{...a,type:13,name:this.name(b),
+role:"group",description:this.description(a,b)}}}};__c.IYa={Tgc:function(a){var b=a.Aw;a=a.Gs.Qu;a.ODa=(new V6d).createNode;a.NDa=(new S6d(a)).createNode;b.Jg.nC=c=>h4(U6d,{...c})}};
+}).call(globalThis,globalThis._5f74ec40302898c5a55451c9fbd04240);}
+
+}])
+//# sourceMappingURL=sourcemaps/d8fb042068ac15df.js.map
